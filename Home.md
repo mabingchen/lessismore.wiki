@@ -1,2 +1,4 @@
 Welcome to the lessismore wiki!
-[[pipeline pic]]
+# pipeline picture
+
+{{pipeline_pic}}
